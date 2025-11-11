@@ -1,0 +1,24 @@
+{
+	"Name": "Spoons.Bubbles",
+	"Description": "Customisable Dome Shield colours for titans",
+	"Version": "2.0.0",
+	"LoadPriority": 2,
+	"ConVars": 
+	[
+	],
+	"Scripts": 
+	[
+		{
+			"Path": "ui/menu_edit_bubbles.nut",
+			"RunOn": "UI",
+			"UICallback":
+			{
+				"Before": "EditBubblesMenu_Init"
+			}
+		}
+	],
+	"Localisation": 
+	[
+		
+	]
+}
